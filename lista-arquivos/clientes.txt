@@ -1,0 +1,5 @@
+Cod_Cli;Nome;Endereco;Fone
+001;leonardo alterado;tres lagoas ms;(67) 99131-3884
+002;Zion Chaves;Belo Horizonte MG;(33) 8404-3627
+003;Lucas Meneghel;Florianópolis SC;(48) 98832-3733
+004;ultimo teste;cidade estado;(66) 99999-9999
